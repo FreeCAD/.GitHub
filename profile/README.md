@@ -17,8 +17,7 @@ FreeCAD is an open-source parametric 3D modeler made primarily to design real-li
 | Repository | Description |
 | --- | --- |
 | [FreeCAD](https://github.com/FreeCAD/FreeCAD) | Official source code of the FreeCAD application. |
-| [FreeCAD-Homepage](https://github.com/FreeCAD/FreeCAD-Homepage) | Source for the current www.freecad.org site. |
-| [Website](https://github.com/FreeCAD/Website) | Work-in-progress unified replacement for the FreeCAD website. |
+| [Website](https://github.com/FreeCAD/Website)  | Source for the current www.freecad.org site. |
 
 ### Addon ecosystem
 
