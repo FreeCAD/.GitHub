@@ -17,8 +17,7 @@ FreeCAD is an open-source parametric 3D modeler made primarily to design real-li
 | Repository | Description |
 | --- | --- |
 | [FreeCAD](https://github.com/FreeCAD/FreeCAD) | Official source code of the FreeCAD application. |
-| [FreeCAD-Homepage](https://github.com/FreeCAD/FreeCAD-Homepage) | Source for the current www.freecad.org site. |
-| [Website](https://github.com/FreeCAD/Website) | Work-in-progress unified replacement for the FreeCAD website. |
+| [Website](https://github.com/FreeCAD/Website) | FreeCAD website. |
 
 ### Addon ecosystem
 
@@ -58,7 +57,7 @@ Workbenches, libraries, and content packs maintained under the FreeCAD organizat
 
 | Repository | Description |
 | --- | --- |
-| [DevelopersHandbook](https://github.com/FreeCAD/DevelopersHandbook) | Handbook for FreeCAD development. |
+| [Development Handbook](https://github.com/FreeCAD/Website/tree/main/content/en/dev) | Handbook for FreeCAD development. |
 | [Addon-Academy](https://github.com/FreeCAD/Addon-Academy) | Tutorials and materials for addon authors. |
 | [Examples](https://github.com/FreeCAD/Examples) | Example FreeCAD files. |
 | [SourceDoc](https://github.com/FreeCAD/SourceDoc) | Generated FreeCAD source-code documentation. |
@@ -135,6 +134,7 @@ Forks of upstream libraries that FreeCAD maintains for its own build.
 | [freecad.github.io](https://github.com/FreeCAD/freecad.github.io) | Former GitHub-pages blog site. |
 | [freecad.workbench_starterkit](https://github.com/FreeCAD/freecad.workbench_starterkit) | Old workbench-addon template, superseded by Addon-Template. |
 | [old_homepage](https://github.com/FreeCAD/old_homepage) | Former FreeCAD landing page. |
+| [FreeCAD-Homepage](https://github.com/FreeCAD/FreeCAD-Homepage) | Source for previous freecad.org site. |
 
 </details>
 
@@ -143,8 +143,8 @@ Forks of upstream libraries that FreeCAD maintains for its own build.
 
 [Main Repo]: https://github.com/FreeCAD/FreeCAD
 [Homepage Site]: https://www.freecad.org 'Official FreeCAD homepage'
-[Handbook]: https://freecad.github.io/DevelopersHandbook 'FreeCAD Developers Handbook'
-[FPA]: https://github.com/FreeCAD/FPA 'FreeCAD Project Association'
+[Handbook]: https://freecad.org/dev 'FreeCAD Development Handbook'
+[FPA]: https://fpa.freecad.org 'FreeCAD Project Association'
 [Index]: https://github.com/FreeCAD/Addons 'Public index of addons'
 
 <!----------------------------------------------------------------------------->
