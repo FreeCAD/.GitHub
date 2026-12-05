@@ -6,7 +6,7 @@
 
 FreeCAD is an open-source parametric 3D modeler made primarily to design real-life objects of any size.
 
-[![Button Homepage]][Homepage Site] [![Button Addons]][Index] [![Button Handbook]][Handbook] [![Button FPA]][FPA]
+[![Button Homepage]][Homepage Site] [![Button Addons]][Index] [![Button FPA]][FPA]
 
 </div>
 
@@ -17,7 +17,7 @@ FreeCAD is an open-source parametric 3D modeler made primarily to design real-li
 | Repository | Description |
 | --- | --- |
 | [FreeCAD](https://github.com/FreeCAD/FreeCAD) | Official source code of the FreeCAD application. |
-| [Website](https://github.com/FreeCAD/Website) | FreeCAD website. |
+| [Website](https://github.com/FreeCAD/Website) | FreeCAD website and development handbook. |
 
 
 
@@ -59,7 +59,6 @@ Workbenches, libraries, and content packs maintained under the FreeCAD organizat
 
 | Repository | Description |
 | --- | --- |
-| [Development Handbook](https://github.com/FreeCAD/Website/tree/main/content/en/dev) | Handbook for FreeCAD development. |
 | [Addon-Academy](https://github.com/FreeCAD/Addon-Academy) | Tutorials and materials for addon authors. |
 | [Examples](https://github.com/FreeCAD/Examples) | Example FreeCAD files. |
 | [SourceDoc](https://github.com/FreeCAD/SourceDoc) | Generated FreeCAD source-code documentation. |
@@ -137,6 +136,7 @@ Forks of upstream libraries that FreeCAD maintains for its own build.
 | [freecad.workbench_starterkit](https://github.com/FreeCAD/freecad.workbench_starterkit) | Old workbench-addon template, superseded by Addon-Template. |
 | [old_homepage](https://github.com/FreeCAD/old_homepage) | Former FreeCAD landing page. |
 | [FreeCAD-Homepage](https://github.com/FreeCAD/FreeCAD-Homepage) | Source for previous freecad.org site. |
+| [Development Handbook](https://github.com/FreeCAD/Website/tree/main/content/en/dev) | Old handbook for FreeCAD development. |
 
 </details>
 
@@ -145,7 +145,6 @@ Forks of upstream libraries that FreeCAD maintains for its own build.
 
 [Main Repo]: https://github.com/FreeCAD/FreeCAD
 [Homepage Site]: https://www.freecad.org 'Official FreeCAD homepage'
-[Handbook]: https://freecad.org/dev 'FreeCAD Development Handbook'
 [FPA]: https://fpa.freecad.org 'FreeCAD Project Association'
 [Index]: https://github.com/FreeCAD/Addons 'Public index of addons'
 
@@ -153,5 +152,4 @@ Forks of upstream libraries that FreeCAD maintains for its own build.
 
 [Button Homepage]: https://img.shields.io/badge/Homepage-418fde?style=for-the-badge&logoColor=white&logo=html5
 [Button Addons]: https://img.shields.io/badge/Addons-3b81c7?style=for-the-badge&logoColor=white&logo=serverfault
-[Button Handbook]: https://img.shields.io/badge/Handbook-3575b5?style=for-the-badge&logoColor=white&logo=bookstack
 [Button FPA]: https://img.shields.io/badge/FPA-2f68a1?style=for-the-badge&logoColor=white&logo=freecad
