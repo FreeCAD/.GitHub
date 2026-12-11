@@ -59,7 +59,6 @@ Workbenches, libraries, and content packs maintained under the FreeCAD organizat
 
 | Repository | Description |
 | --- | --- |
-| [Addon-Academy](https://github.com/FreeCAD/Addon-Academy) | Tutorials and materials for addon authors. |
 | [Examples](https://github.com/FreeCAD/Examples) | Example FreeCAD files. |
 | [SourceDoc](https://github.com/FreeCAD/SourceDoc) | Generated FreeCAD source-code documentation. |
 | [lens-docs](https://github.com/FreeCAD/lens-docs) | Documentation for the Ondsel Lens addon. |
@@ -88,7 +87,7 @@ Workbenches, libraries, and content packs maintained under the FreeCAD organizat
 | [FPA](https://github.com/FreeCAD/FPA) | The FreeCAD Project Association. |
 | [FPA-grant-proposals](https://github.com/FreeCAD/FPA-grant-proposals) | Submit grant proposals to the FPA via issues. |
 | [FreeCAD-Enhancement-Proposals](https://github.com/FreeCAD/FreeCAD-Enhancement-Proposals) | FEPs — formal design-proposal process. |
-| [FreeCAD-developer-meetings](https://github.com/FreeCAD/FreeCAD-developer-meetings) | Agendas and minutes for regular developer meetings. |
+| [Meetings](https://github.com/FreeCAD/Meetings) | Agendas and minutes of the public FreeCAD community meetings. |
 | [Assets](https://github.com/FreeCAD/Assets) | Public assets of the FreeCAD project. |
 
 ### Vendored libraries
@@ -118,6 +117,8 @@ Forks of upstream libraries that FreeCAD maintains for its own build.
 | Repository | Description |
 | --- | --- |
 | [API](https://github.com/FreeCAD/API) | Old `make WebDoc` API documentation output. |
+| [Addon-Academy](https://github.com/FreeCAD/Addon-Academy) | Former tutorials and materials for addon authors, moved to the [website](https://www.freecad.org/dev/academy/). |
+| [DevelopersHandbook](https://github.com/FreeCAD/DevelopersHandbook) | Former handbook for FreeCAD development, moved to the [website](https://www.freecad.org/dev/). |
 | [FreeCAD-Bundle](https://github.com/FreeCAD/FreeCAD-Bundle) | Former standalone build/deploy repo for installable images. |
 | [FreeCAD-CI](https://github.com/FreeCAD/FreeCAD-CI) | Former CI infrastructure. |
 | [FreeCAD-Doc](https://github.com/FreeCAD/FreeCAD-Doc) | Former synced online documentation. |
@@ -125,6 +126,7 @@ Forks of upstream libraries that FreeCAD maintains for its own build.
 | [FreeCAD-Help](https://github.com/FreeCAD/FreeCAD-Help) | Former help-system addon. |
 | [FreeCAD-WebServices](https://github.com/FreeCAD/FreeCAD-WebServices) | Former admin tooling for project web services. |
 | [FreeCAD-blog](https://github.com/FreeCAD/FreeCAD-blog) | Former source for the freecad.github.io blog. |
+| [FreeCAD-developer-meetings](https://github.com/FreeCAD/FreeCAD-developer-meetings) | Former agendas and minutes for developer meetings, superseded by Meetings. |
 | [FreeCAD-documentation](https://github.com/FreeCAD/FreeCAD-documentation) | Former markdown conversion of the FreeCAD wiki. |
 | [FreeCAD-documentation-docusaurus](https://github.com/FreeCAD/FreeCAD-documentation-docusaurus) | Former Docusaurus-based documentation. |
 | [FreeCAD-icons](https://github.com/FreeCAD/FreeCAD-icons) | Former icon-themes repository. |
@@ -136,7 +138,6 @@ Forks of upstream libraries that FreeCAD maintains for its own build.
 | [freecad.workbench_starterkit](https://github.com/FreeCAD/freecad.workbench_starterkit) | Old workbench-addon template, superseded by Addon-Template. |
 | [old_homepage](https://github.com/FreeCAD/old_homepage) | Former FreeCAD landing page. |
 | [FreeCAD-Homepage](https://github.com/FreeCAD/FreeCAD-Homepage) | Source for previous freecad.org site. |
-| [Development Handbook](https://github.com/FreeCAD/Website/tree/main/content/en/dev) | Old handbook for FreeCAD development. |
 
 </details>
 
